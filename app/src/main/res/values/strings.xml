@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KosherLock</string>
+    <string name="accessibility_service_description">מאפשר לאפליקציה לזהות כשאפליקציה חסומה נפתחת ולסגור אותה.</string>
+    <string name="admin_disable_warning">כיבוי הרשאה זו יבטל את החסימה. יש להזין קוד PIN כדי להמשיך.</string>
+    <string name="title_main">KosherLock - ניהול חסימות</string>
+    <string name="btn_enable_accessibility">1. הפעלת שירות הנגישות (חובה)</string>
+    <string name="btn_enable_admin">2. הפעלת מנהל התקן (ממליץ)</string>
+    <string name="btn_set_pin">3. הגדרת קוד PIN להורה</string>
+    <string name="label_apps">בחר אפליקציות לחסימה:</string>
+    <string name="btn_save">שמור חסימות</string>
+    <string name="saved_toast">החסימות נשמרו</string>
+    <string name="enter_pin_title">הזן קוד PIN</string>
+    <string name="wrong_pin">קוד שגוי</string>
+    <string name="blocked_title">האפליקציה הזו חסומה</string>
+    <string name="blocked_body">ההורה שלך חסם את האפליקציה הזו במכשיר.</string>
+    <string name="btn_close">סגור</string>
+</resources>
